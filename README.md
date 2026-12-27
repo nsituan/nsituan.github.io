@@ -64,3 +64,15 @@ Sau đó chạy một lệnh duy nhất (tự cập nhật ngày, commit và pus
 💡 **Không cần máy tính:** mở file trên github.com → bấm ✏️ (Edit) → sửa → *Commit changes*. Trang tự cập nhật sau ~1 phút — làm được cả trên điện thoại.
 
 Nhớ cập nhật trường `"updated"` trong `profile.json` để hiện ngày cập nhật ở chân trang.
+
+## Xuất hiện trên Google
+
+`update.sh` tự chạy `tools/seo.py` để sinh thẻ meta, dữ liệu có cấu trúc (JSON-LD), nội dung tĩnh, `sitemap.xml`, `robots.txt`.
+
+Đăng ký 1 lần với Google Search Console:
+1. Vào https://search.google.com/search-console → *Thêm thuộc tính* → chọn **Tiền tố URL** → nhập `https://nsituan.github.io/`.
+2. Chọn xác minh bằng **Tệp HTML** → tải file `googleXXXX.html` về, bỏ vào thư mục gốc dự án → `./update.sh "Xác minh Google"` → bấm *Xác minh*.
+3. Mục **Sơ đồ trang web** → nhập `sitemap.xml` → Gửi.
+4. Mục **Kiểm tra URL** → nhập `https://nsituan.github.io/` → *Yêu cầu lập chỉ mục*.
+
+Thêm link trang web vào hồ sơ Google Scholar, ORCID, GitHub để Google tìm thấy nhanh hơn.
