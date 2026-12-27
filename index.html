@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trang cá nhân</title>
+  <meta name="description" content="Trang web cá nhân" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    // Áp dụng theme sớm để tránh nháy màn hình
+    document.documentElement.dataset.theme =
+      localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="logo" id="logo">Me</a>
+      <nav>
+        <a href="#about">Giới thiệu</a>
+        <a href="#projects">Dự án</a>
+        <a href="#experience">Kinh nghiệm</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Liên hệ</a>
+        <button id="theme-toggle" aria-label="Đổi giao diện">🌓</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <img id="avatar" class="avatar" alt="Ảnh đại diện" />
+      <div>
+        <p class="eyebrow">Xin chào, tôi là</p>
+        <h1 id="name">...</h1>
+        <p class="title" id="title"></p>
+        <p class="tagline" id="tagline"></p>
+        <div class="socials" id="socials"></div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2>Giới thiệu</h2>
+      <div id="about-text" class="prose"></div>
+      <div id="skills" class="tags"></div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Dự án</h2>
+      <div id="project-list" class="grid"></div>
+    </section>
+
+    <section id="experience" class="container section">
+      <h2>Kinh nghiệm</h2>
+      <ol id="timeline" class="timeline"></ol>
+    </section>
+
+    <section id="blog" class="container section">
+      <h2>Bài viết mới</h2>
+      <div id="post-list" class="posts"></div>
+    </section>
+
+    <section id="contact" class="container section contact">
+      <h2>Liên hệ</h2>
+      <p>Bạn muốn hợp tác hoặc trò chuyện? Hãy gửi email cho tôi.</p>
+      <a id="email-btn" class="btn" href="#">Gửi email</a>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> <span id="footer-name"></span>. Cập nhật lần cuối: <span id="updated"></span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

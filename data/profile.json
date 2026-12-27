@@ -1,0 +1,33 @@
+{
+  "name": "Nguyễn Sĩ Tuấn",
+  "title": "Vi sinh & Tin sinh học",
+  "tagline": "Quan tâm đến genomics vi khuẩn, kháng kháng sinh và phân tích dữ liệu sinh học. Đây là nơi tôi chia sẻ dự án và ghi chép nghiên cứu.",
+  "avatar": "https://avatars.githubusercontent.com/u/291545820?v=4",
+  "email": "",
+  "updated": "2026-12-27",
+  "socials": [
+    { "label": "GitHub", "url": "https://github.com/nsituan" }
+  ],
+  "about": [
+    "Xin chào! Tôi là Nguyễn Sĩ Tuấn, làm việc trong lĩnh vực vi sinh học và tin sinh học, tập trung vào giải trình tự, lắp ráp và chú giải genome vi khuẩn.",
+    "Trang này được cập nhật thường xuyên với các dự án, công bố và bài viết mới."
+  ],
+  "skills": ["R", "Genome assembly", "Genome annotation", "Bioinformatics", "Antimicrobial resistance", "Git"],
+  "projects": [
+    {
+      "name": "DMS06669-ST126-NDM1",
+      "description": "Dữ liệu lắp ráp genome, chú giải và mã phân tích đi kèm bản thảo DMID-D-26-01349.",
+      "tech": ["R", "Genomics"],
+      "demo": "",
+      "source": "https://github.com/nsituan/DMS06669-ST126-NDM1"
+    },
+    {
+      "name": "Trang web cá nhân",
+      "description": "Website tĩnh, nội dung quản lý bằng JSON & Markdown, tự động deploy qua GitHub Pages.",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "demo": "https://nsituan.github.io",
+      "source": "https://github.com/nsituan/nsituan.github.io"
+    }
+  ],
+  "experience": []
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài viết</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html#blog" class="logo">← Quay lại</a>
+      <nav><button id="theme-toggle" aria-label="Đổi giao diện">🌓</button></nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="meta" id="meta"></p>
+    <h1 id="post-title">Đang tải...</h1>
+    <article id="content" class="prose"></article>
+  </main>
+
+  <script src="js/post.js"></script>
+</body>
+</html>
