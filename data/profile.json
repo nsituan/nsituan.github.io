@@ -1,33 +1,282 @@
 {
   "name": "Nguyễn Sĩ Tuấn",
-  "title": "Vi sinh & Tin sinh học",
-  "tagline": "Quan tâm đến genomics vi khuẩn, kháng kháng sinh và phân tích dữ liệu sinh học. Đây là nơi tôi chia sẻ dự án và ghi chép nghiên cứu.",
+  "title": "Vi sinh lâm sàng & Genomics kháng kháng sinh",
+  "tagline": "Nghiên cứu cơ chế kháng kháng sinh của vi khuẩn bằng PCR đa mồi, giải trình tự toàn bộ genome và phân tích genomics quần thể — từ phòng xét nghiệm bệnh viện đến dữ liệu toàn cầu.",
   "avatar": "https://avatars.githubusercontent.com/u/291545820?v=4",
   "email": "",
   "updated": "2026-12-27",
   "socials": [
-    { "label": "GitHub", "url": "https://github.com/nsituan" }
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=dhDSE24AAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0001-9268-9578"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/nsituan"
+    }
   ],
   "about": [
-    "Xin chào! Tôi là Nguyễn Sĩ Tuấn, làm việc trong lĩnh vực vi sinh học và tin sinh học, tập trung vào giải trình tự, lắp ráp và chú giải genome vi khuẩn.",
-    "Trang này được cập nhật thường xuyên với các dự án, công bố và bài viết mới."
+    "Xin chào! Tôi là Nguyễn Sĩ Tuấn (Si-Tuan Nguyen), làm việc trong lĩnh vực vi sinh lâm sàng và genomics vi khuẩn, gắn với Bệnh viện Đa khoa Thống Nhất (Đồng Nai) và Trường Đại học Quốc tế Hồng Bàng.",
+    "Hướng nghiên cứu chính: vi khuẩn kháng carbapenem (Acinetobacter baumannii, Enterobacterales), gen kháng thuốc (blaNDM, blaOXA, CTX-M), Helicobacter pylori, nấm Candida/Candidozyma auris và ứng dụng genomics trong giám sát kháng kháng sinh tại Việt Nam.",
+    "Tôi ủng hộ khoa học mở — dữ liệu genome, chú giải và mã phân tích của các nghiên cứu được chia sẻ công khai trên GitHub và Zenodo."
   ],
-  "skills": ["R", "Genome assembly", "Genome annotation", "Bioinformatics", "Antimicrobial resistance", "Git"],
+  "skills": [
+    "Vi sinh lâm sàng",
+    "Kháng kháng sinh (AMR)",
+    "Multiplex PCR",
+    "Whole-genome sequencing",
+    "Genome assembly & annotation",
+    "Population genomics",
+    "WHONET",
+    "R",
+    "Git"
+  ],
   "projects": [
     {
-      "name": "DMS06669-ST126-NDM1",
-      "description": "Dữ liệu lắp ráp genome, chú giải và mã phân tích đi kèm bản thảo DMID-D-26-01349.",
-      "tech": ["R", "Genomics"],
-      "demo": "",
+      "name": "A. baumannii ST126/KL14 — Tn125-blaNDM-1",
+      "description": "Assemblies, chú giải và mã phân tích cho nghiên cứu blaNDM-1 trên dòng Acinetobacter baumannii xuyên lục địa (Diagn Microbiol Infect Dis, 2026).",
+      "tech": [
+        "R",
+        "Genomics"
+      ],
+      "demo": "https://doi.org/10.5281/zenodo.21914037",
       "source": "https://github.com/nsituan/DMS06669-ST126-NDM1"
     },
     {
-      "name": "Trang web cá nhân",
-      "description": "Website tĩnh, nội dung quản lý bằng JSON & Markdown, tự động deploy qua GitHub Pages.",
-      "tech": ["HTML", "CSS", "JavaScript"],
-      "demo": "https://nsituan.github.io",
-      "source": "https://github.com/nsituan/nsituan.github.io"
+      "name": "Genotyping kháng thuốc sốt rét từ draft genome",
+      "description": "Dữ liệu hỗ trợ: ba nguồn sai số khi xác định kiểu gen kháng thuốc của Plasmodium falciparum (Việt Nam) từ genome công khai.",
+      "tech": [
+        "Plasmodium",
+        "Genomics"
+      ],
+      "demo": "https://doi.org/10.5281/zenodo.24855538",
+      "source": ""
+    },
+    {
+      "name": "Genome ký sinh trùng gây bệnh tại Việt Nam",
+      "description": "Scoping review dữ liệu genome nhân, ty thể, apicoplast của ký sinh trùng: bảng trích xuất, nhật ký tìm kiếm và script phân tích.",
+      "tech": [
+        "Scoping review",
+        "Data"
+      ],
+      "demo": "https://doi.org/10.5281/zenodo.24996742",
+      "source": ""
+    },
+    {
+      "name": "Bloodstream A. baumannii — population genomics",
+      "description": "Nghiên cứu liên kết genomics quần thể toàn cầu: A. baumannii phân lập từ máu không phải nhóm di truyền riêng biệt của dòng quốc tế ưu thế.",
+      "tech": [
+        "Population genomics"
+      ],
+      "demo": "https://doi.org/10.5281/zenodo.21027842",
+      "source": ""
     }
   ],
-  "experience": []
+  "experience": [],
+  "authorName": "Nguyễn Sĩ Tuấn",
+  "metrics": {
+    "citations": 189,
+    "hIndex": 6,
+    "i10Index": 5,
+    "scholarUrl": "https://scholar.google.com/citations?user=dhDSE24AAAAJ&hl=en",
+    "source": "Chỉ số tính từ OpenAlex, có thể khác Google Scholar."
+  },
+  "publications": [
+    {
+      "title": "Same-day direct disc-diffusion antimicrobial susceptibility testing from positive blood culture bottles: a dual-standard (CLSI M100 / EUCAST RAST) protocol optimized for resource-limited microbiology laboratories",
+      "authors": "Nguyễn Sĩ Tuấn, Uyen T. X Phan",
+      "venue": "MethodsX",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.mex.2026.104276"
+    },
+    {
+      "title": "High prevalence of CTX-M-associated multidrug resistance and diagnostic accuracy of NG-Test CTX-M Multi among ESBL-producing Escherichia coli in Vietnam",
+      "authors": "Lê Thị Loan, Nguyễn Sĩ Tuấn, Lê Văn Chương, Thuy Nguyen, Thi Hang Nguyen, Friend Maviza",
+      "venue": "Microbiology Spectrum",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.1128/spectrum.01330-26"
+    },
+    {
+      "title": "Distinctive antimicrobial resistance phenotypes of PVL-positive Staphylococcus aureus in a Vietnamese tertiary hospital",
+      "authors": "Tuong Vi Vu, Hồng Loan Lương, M. Chau, Pham Thi Truong Ngan, Vũ Hoàng Yến Nguyễn, Nguyễn Sĩ Tuấn, Minh Tuấn Huỳnh",
+      "venue": "Asian Pacific Journal of Tropical Medicine",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.4103/apjtm.apjtm_335_26"
+    },
+    {
+      "title": "Carbapenemase-producing Enterobacterales at Thong Nhat general hospital, Dong Nai province, Vietnam: Characterization by multiplex PCR and BD PhoenixTM M50",
+      "authors": "Nguyễn Sĩ Tuấn, Nguyễn Thị Ngọc Ánh, Thi Trinh Vo, Nguyễn Thị Thùy Linh, Thi Hoa Ha",
+      "venue": "Vietnam Journal of Biotechnology",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.15625/vjbt-24422"
+    },
+    {
+      "title": "Đánh giá hiệu quả tiệt trừ Helicobacter pylori lần đầu của phác đồ bốn thuốc có bismuth cải biên trên bệnh nhân viêm dạ dày",
+      "authors": "Đặng Ngọc Quý Huệ, Trần Thị Liên, Đinh Thị Hương Thơm, Cao Duy Tùng, Lê Nguyễn Đăng Khoa Lê Nguyễn Đăng Khoa, Bùi Mai Nguyệt Anh, Nguyễn Sĩ Tuấn, Nguyễn Thị Kim Loan",
+      "venue": "Tạp chí Khoa học tiêu hóa Việt Nam",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.63583/8k51tq63"
+    },
+    {
+      "title": "blaOXA-23/blaNDM co-carriage among clinical Acinetobacter baumannii isolates from southern Vietnam and its association with multiclass antimicrobial resistance",
+      "authors": "Nguyễn Sĩ Tuấn, Minh Thông Nguyễn, Duy Nhất Lê, Lê Văn Chương, Huỳnh Minh Tuấn",
+      "venue": "Infezioni in Medicina",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.53854/liim-3403-8"
+    },
+    {
+      "title": "Tn125-borne blaNDM-1 is decoupled from clonal background in a transcontinental Acinetobacter baumannii ST126/KL14 lineage",
+      "authors": "Nguyễn Sĩ Tuấn, Hua My Ngoc, Le Duy Nhat",
+      "venue": "Diagnostic Microbiology and Infectious Disease",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.1016/j.diagmicrobio.2026.117628"
+    },
+    {
+      "title": "Đặc điểm điều trị nhiễm trùng mô mềm tại khoa ctch - bệnh viện đhyd tp.hcm giai đoạn 2022-2024",
+      "authors": "Trần Nguyễn Phương, Lê Đức Đôn, Nguyễn Sĩ Tuấn, Bùi Hồng Thiên Thanh",
+      "venue": "Tạp chí Y học Cộng đồng",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.52163/yhc.v67i7.5942"
+    },
+    {
+      "title": "First report of Candidozyma auris in Vietnam",
+      "authors": "Trương Thiên Phú, Anh Tuan Nguyen, Nguyễn Sĩ Tuấn",
+      "venue": "BMC Microbiology",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.1186/s12866-025-04583-3"
+    },
+    {
+      "title": "Multiplex real-time PCR for simultaneous detection of staphylococcal enterotoxin genes (sea–sej) in Staphylococcus aureus",
+      "authors": "Truong Ngoc Huynh, Thanh Thi Ngoc Tran, Nguyễn Sĩ Tuấn, Thi Phuong Trang Phan",
+      "venue": "SSRN Electronic Journal",
+      "year": 2026,
+      "citations": 0,
+      "url": "https://doi.org/10.2139/ssrn.7037098"
+    },
+    {
+      "title": "Xây dựng và tối ưu hóa quy trình pcr đa mồi phát hiện đồng thời các gen blaoxa trên acinetobacter baumannii kháng carbapenem",
+      "authors": "Nguyễn Sĩ Tuấn, Viết Lãm Trần, Duy Nhất Lê, Minh Tuấn Huỳnh",
+      "venue": "Tạp chí Y học Việt Nam",
+      "year": 2025,
+      "citations": 0,
+      "url": "https://doi.org/10.51298/vmj.v557i1.16631"
+    },
+    {
+      "title": "Giá trị chẩn đoán và tỷ lệ huyết thanh dương tính toxocariasis bằng elisa tại bệnh viện thống nhất đồng nai",
+      "authors": "Minh Đăng Châu, Thụy Đan Thanh Nguyễn, Phương Dung Nguyễn, Thị Kim Loan Nguyễn, Nguyễn Sĩ Tuấn, Minh Tuấn Huỳnh",
+      "venue": "Tạp chí Y học Việt Nam",
+      "year": 2025,
+      "citations": 0,
+      "url": "https://doi.org/10.51298/vmj.v557i1.16636"
+    },
+    {
+      "title": "Nghiên cứu giá trị của phương pháp sinh ống mầm và chromagar candida so với rapid yeast plus trong định loài candida sp.",
+      "authors": "Thụy Nhật Anh Trần, Thanh Nhật Nguyễn, Thị Hiện Nguyễn, Thị Hoa Hà, Thị Bích Tiền Nguyễn, Nguyễn Sĩ Tuấn",
+      "venue": "Tạp chí Y học Việt Nam",
+      "year": 2025,
+      "citations": 0,
+      "url": "https://doi.org/10.51298/vmj.v555i1.15953"
+    },
+    {
+      "title": "Public knowledge and attitudes towards antibiotics and antimicrobial resistance (AMR) in vietnam: a cross-sectional study",
+      "authors": "Van Nhi Tran, Thuc Quyen Huynh, Pham Tuyet Nhi Nguyen, Thi Phuong Truc Nguyen, Hoang An Nguyen, …, Nguyễn Sĩ Tuấn, … (12 tác giả)",
+      "venue": "Antimicrobial Stewardship & Healthcare Epidemiology",
+      "year": 2025,
+      "citations": 9,
+      "url": "https://doi.org/10.1017/ash.2025.10034"
+    },
+    {
+      "title": "Prospective validation study: a non-invasive circulating tumor DNA-based assay for simultaneous early detection of multiple cancers in asymptomatic adults",
+      "authors": "Lưu Hồng Đăng Nguyễn, Thị Huệ Hạnh Nguyễn, Van Hoi Le, Bui Vinh Quang, Lan Hieu Nguyen, …, Nguyễn Sĩ Tuấn, … (70 tác giả)",
+      "venue": "BMC Medicine",
+      "year": 2025,
+      "citations": 53,
+      "url": "https://doi.org/10.1186/s12916-025-03929-y"
+    },
+    {
+      "title": "Ứng dụng phần mềm whonet để theo dõi tình trạng kháng kháng sinh của các vi khuẩn thường gặp và xây dựng phác đồ sử dụng kháng sinh ban đầu tại bệnh viện đa khoa thống nhất đồng nai từ năm 2020 - 2023",
+      "authors": "Nguyễn Sĩ Tuấn, Thị Ngọc Anh Nguyễn, Thị Ngọc Trinh Võ, Thị Thùy Linh Nguyễn",
+      "venue": "Tạp chí Truyền nhiễm Việt Nam",
+      "year": 2024,
+      "citations": 1,
+      "url": "https://doi.org/10.59873/vjid.v3i47.392"
+    },
+    {
+      "title": "A consultation and work-up diagnosis protocol for a multicancer early detection test: a case series study",
+      "authors": "Lưu Hồng Đăng Nguyễn, Bá Linh Tiêu, Thị Thanh Bình Nguyễn, Nhung Phuong Ha, Giang Thi Huong Nguyen, …, Nguyễn Sĩ Tuấn, … (51 tác giả)",
+      "venue": "Future Science OA",
+      "year": 2024,
+      "citations": 6,
+      "url": "https://doi.org/10.1080/20565623.2024.2395244"
+    },
+    {
+      "title": "động học procalcitonin ở bệnh nhân viêm phổi do vi khuẩn",
+      "authors": "Nguyễn Sĩ Tuấn, Đào Thị Loan, Nguyễn Thị Ngọc Ánh, Phạm Văn Dũng",
+      "venue": "Tạp chí Y học Cộng đồng",
+      "year": 2024,
+      "citations": 0,
+      "url": "https://doi.org/10.52163/yhc.v65icd1.962"
+    },
+    {
+      "title": "Analytical and Clinical Validation of a Circulating Tumor DNA-Based Assay for Multi-Cancer Early Detection",
+      "authors": "Lưu Hồng Đăng Nguyễn, Thị Huệ Hạnh Nguyễn, Van Hoi Le, Vinh-Quang Bui, Lan Hieu Nguyen, …, Nguyễn Sĩ Tuấn, … (70 tác giả)",
+      "venue": "SSRN Electronic Journal",
+      "year": 2024,
+      "citations": 3,
+      "url": "https://doi.org/10.2139/ssrn.4819273"
+    },
+    {
+      "title": "Clinical validation of a ctDNA-Based Assay for Multi-Cancer Detection: An Interim Report from a Vietnamese Longitudinal Prospective Cohort Study of 2795 Participants",
+      "authors": "Thị Huệ Hạnh Nguyễn, Y‐Thanh Lu, Van Hoi Le, Vinh-Quang Bui, Lan Hieu Nguyen, …, Nguyễn Sĩ Tuấn, … (64 tác giả)",
+      "venue": "Cancer Investigation",
+      "year": 2023,
+      "citations": 23,
+      "url": "https://doi.org/10.1080/07357907.2023.2173773"
+    },
+    {
+      "title": "High rates of clarithromycin and levofloxacin resistance of Helicobacter pylori in patients with chronic gastritis in the south east area of Vietnam",
+      "authors": "Ngoc Quy Hue Dang, Thị Minh Thi Hà, Nguyễn Sĩ Tuấn, Nguyen Dang Khoa Le, Thi Minh Thi Nguyen, Thanh Hải Nguyễn, Thi Thu Hang Pham, Van Huy Tran",
+      "venue": "Journal of Global Antimicrobial Resistance",
+      "year": 2020,
+      "citations": 40,
+      "url": "https://doi.org/10.1016/j.jgar.2020.06.007"
+    },
+    {
+      "title": "Genomic features, whole-genome phylogenetic and comparative genomic analysis of extreme-drug-resistant ventilator-associated-pneumonia Acinetobacter baumannii strain in a Vietnam hospital",
+      "authors": "Nguyễn Sĩ Tuấn, Hua My Ngoc, Le Duy Nhat, Nguyễn Văn Cương, Huy Quang Pham, Nguyễn Thúy Hương",
+      "venue": "Infection, Genetics and Evolution",
+      "year": 2020,
+      "citations": 17,
+      "url": "https://doi.org/10.1016/j.meegid.2020.104178"
+    },
+    {
+      "title": "Carbapenemase Genes and Multidrug Resistance of Acinetobacter Baumannii: A Cross Sectional Study of Patients with Pneumonia in Southern Vietnam",
+      "authors": "Hoang Quoc Cuong, Thao Nguyen Thi Phuong, Hai Duc Nguyen, Trung Le Tran, Hang Tran Thi Thu, Nguyễn Sĩ Tuấn, Lan Phan Trong",
+      "venue": "Antibiotics",
+      "year": 2019,
+      "citations": 37,
+      "url": "https://doi.org/10.3390/antibiotics8030148"
+    },
+    {
+      "title": "Evaluation of helicobacter pylori resistance to clarithromycin and levofloxacin by epsilometer test in dong nai province, 2013",
+      "authors": "Ngoc Quy Hue Dang, Van Huy Tran, Nguyễn Sĩ Tuấn, Nguyen Dang Khoa Le, Thi Minh Thi Nguyen, Thi Thu Hang Pham, Thi Hien Pham, Nam Tran Bui",
+      "venue": "Journal of Medicine and Pharmacy",
+      "year": 2014,
+      "citations": 0,
+      "url": "https://doi.org/10.34071/jmp.2014.2.2"
+    }
+  ]
 }

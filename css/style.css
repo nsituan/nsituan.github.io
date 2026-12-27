@@ -79,6 +79,28 @@ a:hover { text-decoration: underline; }
   padding: 4px 12px; border-radius: 999px; font-size: .85rem;
 }
 
+/* Publications */
+.metrics { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 24px; }
+.metric {
+  background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px 22px; min-width: 120px; text-align: center;
+}
+.metric b { display: block; font-size: 1.6rem; color: var(--accent); line-height: 1.2; }
+.metric span { color: var(--muted); font-size: .85rem; }
+.pubs { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.pubs li { padding: 14px 18px; border: 1px solid var(--border); border-radius: var(--radius); display: flex; gap: 16px; }
+.pubs .year { color: var(--accent); font-weight: 700; min-width: 44px; }
+.pubs .ptitle { font-weight: 600; color: var(--text); }
+.pubs .authors, .pubs .venue { color: var(--muted); font-size: .9rem; }
+.pubs .authors b { color: var(--text); }
+.pubs .cites { margin-left: auto; color: var(--muted); font-size: .85rem; white-space: nowrap; }
+.btn-outline {
+  margin-top: 16px; background: none; border: 1px solid var(--border); color: var(--text);
+  padding: 8px 22px; border-radius: 999px; cursor: pointer; font: inherit;
+}
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 680px) { .pubs li { flex-direction: column; gap: 4px; } .pubs .cites { margin-left: 0; } }
+
 /* Projects */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; }
 .card {

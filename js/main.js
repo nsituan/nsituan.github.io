@@ -38,6 +38,44 @@ async function init() {
     $("about-text").innerHTML = (p.about || []).map((t) => `<p>${esc(t)}</p>`).join("");
     $("skills").innerHTML = (p.skills || []).map((s) => `<span class="tag">${esc(s)}</span>`).join("");
 
+    // Công bố khoa học
+    const m = p.metrics || {};
+    $("metrics").innerHTML = [
+      ["citations", "Trích dẫn"],
+      ["hIndex", "h-index"],
+      ["i10Index", "i10-index"],
+      ["count", "Công bố"],
+    ]
+      .map(([k, label]) => {
+        const v = k === "count" ? (p.publications || []).length : m[k];
+        return v || v === 0 ? `<div class="metric"><b>${esc(v)}</b><span>${label}</span></div>` : "";
+      })
+      .join("") +
+      (m.scholarUrl ? `<a class="metric" href="${esc(m.scholarUrl)}" target="_blank" rel="noopener"><b>↗</b><span>Google Scholar</span></a>` : "");
+    if (m.source) $("metrics").insertAdjacentHTML("afterend", `<p class="meta" style="margin:-12px 0 20px">${esc(m.source)}</p>`);
+    const pubs = [...(p.publications || [])].sort((a, b) => (b.year || 0) - (a.year || 0));
+    const me = p.authorName || "";
+    const pubHTML = (pu) => `
+      <li>
+        <span class="year">${esc(pu.year || "")}</span>
+        <div>
+          ${pu.url ? `<a class="ptitle" href="${esc(pu.url)}" target="_blank" rel="noopener">${esc(pu.title)}</a>` : `<span class="ptitle">${esc(pu.title)}</span>`}
+          <div class="authors">${me ? esc(pu.authors).replaceAll(esc(me), `<b>${esc(me)}</b>`) : esc(pu.authors)}</div>
+          <div class="venue">${esc(pu.venue || "")}</div>
+        </div>
+        ${pu.citations ? `<span class="cites">${esc(pu.citations)} trích dẫn</span>` : ""}
+      </li>`;
+    const LIMIT = 10;
+    $("pub-list").innerHTML = pubs.slice(0, LIMIT).map(pubHTML).join("");
+    if (pubs.length > LIMIT) {
+      $("pub-more").hidden = false;
+      $("pub-more").textContent = `Xem tất cả (${pubs.length})`;
+      $("pub-more").onclick = () => {
+        $("pub-list").innerHTML = pubs.map(pubHTML).join("");
+        $("pub-more").hidden = true;
+      };
+    }
+
     $("project-list").innerHTML = (p.projects || [])
       .map(
         (pr) => `
@@ -93,6 +131,7 @@ async function init() {
       $(id).style.display = "none";
       document.querySelector(`nav a[href="#${id}"]`)?.style.setProperty("display", "none");
     };
+    hide("publications", !pubs.length);
     hide("projects", !(p.projects || []).length);
     hide("experience", !(p.experience || []).length);
     hide("blog", !sorted.length);
