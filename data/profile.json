@@ -143,7 +143,7 @@
       "url": "https://doi.org/10.1016/j.diagmicrobio.2026.117628"
     },
     {
-      "title": "Đặc điểm điều trị nhiễm trùng mô mềm tại khoa ctch - bệnh viện đhyd tp.hcm giai đoạn 2022-2024",
+      "title": "Đặc điểm điều trị nhiễm trùng mô mềm tại Khoa CTCH – Bệnh viện ĐHYD TP.HCM giai đoạn 2022–2024",
       "authors": "Trần Nguyễn Phương, Lê Đức Đôn, Nguyễn Sĩ Tuấn, Bùi Hồng Thiên Thanh",
       "venue": "Tạp chí Y học Cộng đồng",
       "year": 2026,
@@ -167,7 +167,7 @@
       "url": "https://doi.org/10.2139/ssrn.7037098"
     },
     {
-      "title": "Xây dựng và tối ưu hóa quy trình pcr đa mồi phát hiện đồng thời các gen blaoxa trên acinetobacter baumannii kháng carbapenem",
+      "title": "Xây dựng và tối ưu hóa quy trình PCR đa mồi phát hiện đồng thời các gen blaOXA trên Acinetobacter baumannii kháng carbapenem",
       "authors": "Nguyễn Sĩ Tuấn, Viết Lãm Trần, Duy Nhất Lê, Minh Tuấn Huỳnh",
       "venue": "Tạp chí Y học Việt Nam",
       "year": 2025,
@@ -175,7 +175,7 @@
       "url": "https://doi.org/10.51298/vmj.v557i1.16631"
     },
     {
-      "title": "Giá trị chẩn đoán và tỷ lệ huyết thanh dương tính toxocariasis bằng elisa tại bệnh viện thống nhất đồng nai",
+      "title": "Giá trị chẩn đoán và tỷ lệ huyết thanh dương tính Toxocariasis bằng ELISA tại Bệnh viện Thống Nhất Đồng Nai",
       "authors": "Minh Đăng Châu, Thụy Đan Thanh Nguyễn, Phương Dung Nguyễn, Thị Kim Loan Nguyễn, Nguyễn Sĩ Tuấn, Minh Tuấn Huỳnh",
       "venue": "Tạp chí Y học Việt Nam",
       "year": 2025,
@@ -183,7 +183,7 @@
       "url": "https://doi.org/10.51298/vmj.v557i1.16636"
     },
     {
-      "title": "Nghiên cứu giá trị của phương pháp sinh ống mầm và chromagar candida so với rapid yeast plus trong định loài candida sp.",
+      "title": "Nghiên cứu giá trị của phương pháp sinh ống mầm và CHROMagar Candida so với Rapid Yeast Plus trong định loài Candida sp.",
       "authors": "Thụy Nhật Anh Trần, Thanh Nhật Nguyễn, Thị Hiện Nguyễn, Thị Hoa Hà, Thị Bích Tiền Nguyễn, Nguyễn Sĩ Tuấn",
       "venue": "Tạp chí Y học Việt Nam",
       "year": 2025,
@@ -207,7 +207,7 @@
       "url": "https://doi.org/10.1186/s12916-025-03929-y"
     },
     {
-      "title": "Ứng dụng phần mềm whonet để theo dõi tình trạng kháng kháng sinh của các vi khuẩn thường gặp và xây dựng phác đồ sử dụng kháng sinh ban đầu tại bệnh viện đa khoa thống nhất đồng nai từ năm 2020 - 2023",
+      "title": "Ứng dụng phần mềm WHONET để theo dõi tình trạng kháng kháng sinh của các vi khuẩn thường gặp và xây dựng phác đồ sử dụng kháng sinh ban đầu tại Bệnh viện Đa khoa Thống Nhất Đồng Nai từ năm 2020–2023",
       "authors": "Nguyễn Sĩ Tuấn, Thị Ngọc Anh Nguyễn, Thị Ngọc Trinh Võ, Thị Thùy Linh Nguyễn",
       "venue": "Tạp chí Truyền nhiễm Việt Nam",
       "year": 2024,
@@ -223,7 +223,7 @@
       "url": "https://doi.org/10.1080/20565623.2024.2395244"
     },
     {
-      "title": "động học procalcitonin ở bệnh nhân viêm phổi do vi khuẩn",
+      "title": "Động học procalcitonin ở bệnh nhân viêm phổi do vi khuẩn",
       "authors": "Nguyễn Sĩ Tuấn, Đào Thị Loan, Nguyễn Thị Ngọc Ánh, Phạm Văn Dũng",
       "venue": "Tạp chí Y học Cộng đồng",
       "year": 2024,
@@ -271,12 +271,16 @@
       "url": "https://doi.org/10.3390/antibiotics8030148"
     },
     {
-      "title": "Evaluation of helicobacter pylori resistance to clarithromycin and levofloxacin by epsilometer test in dong nai province, 2013",
+      "title": "Evaluation of Helicobacter pylori resistance to clarithromycin and levofloxacin by Epsilometer test in Dong Nai province, 2013",
       "authors": "Ngoc Quy Hue Dang, Van Huy Tran, Nguyễn Sĩ Tuấn, Nguyen Dang Khoa Le, Thi Minh Thi Nguyen, Thi Thu Hang Pham, Thi Hien Pham, Nam Tran Bui",
       "venue": "Journal of Medicine and Pharmacy",
       "year": 2014,
       "citations": 0,
       "url": "https://doi.org/10.34071/jmp.2014.2.2"
     }
+  ],
+  "affiliations": [
+    "Bệnh viện Đa khoa Thống Nhất Đồng Nai",
+    "Trường Đại học Quốc tế Hồng Bàng"
   ]
 }
